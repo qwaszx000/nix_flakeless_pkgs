@@ -15,7 +15,7 @@ in pkgs.callPackage mkWPDev {
   ];
 
   # Without leading slash
-  projectPath = builtins.getEnv "PWD";
+  projectPath = pwd;
 
   nginxPort = 8081;
 }
