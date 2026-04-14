@@ -5,14 +5,14 @@
 let
   pwd = builtins.getEnv "PWD";
 
-  # utilsGit = builtins.fetchGit {
-  #   url = "https://github.com/qwaszx000/nix_flakeless_pkgs";
-  #   ref = "master";
-  #   rev = "05ceea4e77c20aa3a9f6a30ebaa716ca3195072e";
-  # };
-  # utils = import utilsGit;
+  utilsGit = builtins.fetchGit {
+    url = "https://github.com/qwaszx000/nix_flakeless_pkgs";
+    ref = "master";
+    rev = "ac9f219525248392cdb7fd81241898de33c1273e";
+  };
+  utils = import utilsGit;
   
-  utils = import ../../default.nix;
+  # utils = import ../../default.nix;
   inherit (utils) mkWPDev;
 
 in pkgs.callPackage mkWPDev {
