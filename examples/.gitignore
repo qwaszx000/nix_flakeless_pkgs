@@ -1,3 +1,5 @@
 */services
 */wordpress/**
 !*/wordpress/index.php
+*/wordpress_root/**
+!*/wordpress_root/index.php
